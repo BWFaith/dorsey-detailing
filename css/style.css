@@ -1220,3 +1220,13 @@ footer a:hover {
   color: var(--muted);
   margin-top: 0.8rem;
 }
+@media (max-width: 700px) {
+  .hero-cta {
+    flex-direction: column;
+  }
+  .hero-cta .btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+}
